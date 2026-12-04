@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Diagnóstico · DAW 0614</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Panel de Diagnóstico</h1>
+    <p>0614 · Despliegue de Aplicaciones Web · Despliegue seguro en capas</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Estado del backend</h2>
+      <p>
+        <span id="estado" class="badge badge-wait">Comprobando…</span>
+      </p>
+      <dl>
+        <dt>Uptime</dt><dd id="uptime">—</dd>
+        <dt>Última comprobación</dt><dd id="timestamp">—</dd>
+      </dl>
+      <button id="btn-refrescar" type="button">Refrescar</button>
+    </section>
+
+    <section class="card">
+      <h2>Información del servicio</h2>
+      <dl>
+        <dt>Módulo</dt><dd id="modulo">—</dd>
+        <dt>Entorno</dt><dd id="entorno">—</dd>
+        <dt>Hostname (contenedor)</dt><dd id="hostname">—</dd>
+      </dl>
+    </section>
+
+    <section class="card">
+      <h2>Cadena Proxy → App</h2>
+      <dl>
+        <dt>Protocolo recibido</dt><dd id="protocolo">—</dd>
+        <dt>IP cliente propagada</dt><dd id="ip">—</dd>
+        <dt>Host</dt><dd id="host">—</dd>
+        <dt>X-Forwarded-For</dt><dd id="xff">—</dd>
+        <dt>X-Forwarded-Proto</dt><dd id="xfp">—</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>Frontend estático servido por Nginx · API Node/Express en red interna</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
